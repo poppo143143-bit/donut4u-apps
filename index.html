@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>donut4u Apps – Free Android apps and games</title>
+<meta name="description" content="Download free Android apps and games from donut4u. Safe, simple and free to use.">
+<meta name="theme-color" content="#c2185b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%A9%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#fff8f3; --card:#ffffff; --text:#2b1d22; --muted:#5c4a51; --line:#ecd9d2;
+  --brand:#c2185b; --brand-text:#ffffff; --soft:#fde3ec; --focus:#1a5fd0; --ok:#1b6e3a;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#1a1316; --card:#261c20; --text:#f7ebef; --muted:#cdb9c1; --line:#43323a;
+        --brand:#ff8fb5; --brand-text:#2b0a17; --soft:#3a2230; --focus:#8ab4ff; --ok:#7fdc9f}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--brand);color:var(--brand-text);padding:10px 16px;border-radius:10px;z-index:10;font-weight:700}
+.skip:focus{top:12px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header.site{background:var(--card);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:1.35rem;text-decoration:none;color:var(--text);display:flex;align-items:center;gap:8px}
+.logo span{color:var(--brand)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:6px;flex-wrap:wrap}
+nav a{display:inline-block;padding:10px 14px;border-radius:999px;text-decoration:none;color:var(--text);font-weight:600;min-height:44px}
+nav a:hover{background:var(--soft)}
+.hero{padding:40px 0 24px;text-align:center}
+.hero h1{font-size:clamp(1.9rem,6vw,3rem);line-height:1.15;margin:0 0 12px}
+.hero p{max-width:620px;margin:0 auto 20px;color:var(--muted);font-size:1.1rem}
+.stats{display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:0;padding:0;list-style:none}
+.stats li{background:var(--soft);border-radius:999px;padding:8px 18px;font-weight:700}
+section{padding:28px 0}
+h2{font-size:1.6rem;margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 18px}
+.search{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}
+.search label{font-weight:700;width:100%}
+.search input{flex:1;min-width:200px;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--text);min-height:48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.app{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.top{display:flex;gap:14px;align-items:center}
+.ico{width:72px;height:72px;border-radius:18px;object-fit:cover;background:var(--soft);display:grid;place-items:center;font-size:2.4rem;flex:none}
+.app h3{margin:0;font-size:1.25rem;line-height:1.25}
+.tag{margin:0;color:var(--muted);font-size:.95rem}
+.badge{display:inline-block;background:var(--soft);border-radius:999px;padding:2px 10px;font-size:.85rem;font-weight:700;margin-top:4px}
+.desc{margin:0}
+.meta{display:flex;gap:6px 14px;flex-wrap:wrap;margin:0;padding:0;list-style:none;color:var(--muted);font-size:.95rem}
+.meta b{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--brand);color:var(--brand-text);font-weight:800;text-decoration:none;padding:14px 20px;border-radius:14px;min-height:52px;border:0;font-size:1.05rem;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.alt{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.app .btn{margin-top:auto}
+.note{background:var(--soft);border-radius:14px;padding:12px 16px;margin:16px 0 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 10px}
+summary{cursor:pointer;padding:14px 16px;font-weight:700;min-height:48px;list-style-position:inside}
+details div{padding:0 16px 14px}
+details ol,details ul{margin:6px 0 0;padding-left:22px}
+.empty{padding:20px;text-align:center;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:24px 0 40px;color:var(--muted);font-size:.95rem;text-align:center}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#apps">Skip to the apps</a>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="donut4u Apps, home"><span aria-hidden="true">🍩</span> donut4u <span>Apps</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#apps">Apps</a></li>
+        <li><a href="#install">How to install</a></li>
+        <li><a href="#submit">Submit your app</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <h1>Free Android apps and games</h1>
+      <p>Simple apps made by donut4u. Tap download, install, and enjoy. No sign-up needed.</p>
+      <ul class="stats" aria-label="Site numbers">
+        <li><span id="statApps">–</span> <span id="statAppsW">apps</span></li>
+        <li><span id="statDl">–</span> downloads</li>
+      </ul>
+    </div>
+
+    <section id="apps" aria-labelledby="appsH">
+      <h2 id="appsH">All apps</h2>
+      <p class="lead">Every app is free. Downloads are counted automatically.</p>
+      <div class="search" role="search">
+        <label for="q">Search apps</label>
+        <input id="q" type="search" placeholder="Type an app name, like farm" autocomplete="off">
+      </div>
+      <p id="status" class="vh" role="status" aria-live="polite"></p>
+      <ul id="list" class="grid" aria-label="App list"></ul>
+      <p id="empty" class="empty" hidden>No apps found. Try another word.</p>
+    </section>
+
+    <section id="install" aria-labelledby="instH">
+      <h2 id="instH">How to install an app</h2>
+      <p class="lead">These apps are not on the Play Store, so Android asks one extra question. It takes one minute.</p>
+      <details open>
+        <summary>Step by step</summary>
+        <div>
+          <ol>
+            <li>Tap the <b>Download APK</b> button of the app you want.</li>
+            <li>When the download finishes, tap the file to open it.</li>
+            <li>If Android says it is blocked, tap <b>Settings</b> and turn on <b>Allow from this source</b> for your browser. Then go back.</li>
+            <li>Tap <b>Install</b>. If you see a warning, tap <b>Install anyway</b>.</li>
+            <li>Open the app from your home screen. Enjoy!</li>
+          </ol>
+        </div>
+      </details>
+      <details>
+        <summary>Will an update keep my progress?</summary>
+        <div>Yes. Just download the newest version from this page and install it over the old one. Your saved data stays.</div>
+      </details>
+      <details>
+        <summary>Is it safe?</summary>
+        <div>Every app on this page is checked by donut4u before it is added. Only download apps from this website, and never from links sent by strangers.</div>
+      </details>
+    </section>
+
+    <section id="submit" aria-labelledby="subH">
+      <h2 id="subH">Submit your app</h2>
+      <p class="lead">Made your own Android app? Send it to us. We check every app first, and only approved apps are shown here.</p>
+      <ol>
+        <li>Open the form below. A free GitHub account is needed.</li>
+        <li>Tell us the app name, what it does, and give a download link.</li>
+        <li>We check it. If it is approved, it appears on this page.</li>
+      </ol>
+      <p><a id="submitLink" class="btn alt" href="#">Open the submit form</a></p>
+      <p class="note"><b>Rules:</b> no viruses, no copied apps, no hidden ads or tracking, and nothing harmful. We may remove any app at any time.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© <span id="year"></span> donut4u. Free apps for everyone.</p>
+  </div>
+</footer>
+
+<script>
+/* ===== SETTINGS: change these two lines only if you rename your repository ===== */
+const SITE_OWNER = 'poppo143143-bit';
+const SITE_REPO  = 'donut4u-apps';
+/* ================================================================================ */
+
+const $ = id => document.getElementById(id);
+const nf = new Intl.NumberFormat('en');
+let APPS = [];
+
+$('year').textContent = new Date().getFullYear();
+$('submitLink').href = `https://github.com/${SITE_OWNER}/${SITE_REPO}/issues/new?title=${encodeURIComponent('New app: ')}&body=${encodeURIComponent('App name:\nWhat it does:\nDownload link (APK):\nYour contact (optional):\n')}`;
+
+function fmtSize(b){return b>1048576?(b/1048576).toFixed(1)+' MB':Math.max(1,Math.round(b/1024))+' KB'}
+function fmtDate(s){try{return new Date(s).toLocaleDateString('en',{year:'numeric',month:'short',day:'numeric'})}catch(e){return ''}}
+
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+
+function card(a,i){
+  const li=el('li','app');li.dataset.search=(a.name+' '+(a.tagline||'')+' '+(a.description||'')+' '+(a.category||'')).toLowerCase();
+  const top=el('div','top');
+  let ic;
+  if(a.icon&&/\.(png|jpe?g|webp|svg)$/i.test(a.icon)){
+    ic=el('img','ico');ic.alt='';ic.width=72;ic.height=72;ic.loading='lazy';
+    ic.src=a.icon.startsWith('http')?a.icon:`https://raw.githubusercontent.com/${a.repo}/main/${a.icon}`;
+    ic.onerror=()=>{const f=el('div','ico','📱');f.setAttribute('aria-hidden','true');ic.replaceWith(f)};
+  }else{ic=el('div','ico',a.icon||'📱');ic.setAttribute('aria-hidden','true')}
+  const t=el('div');
+  const h=el('h3',null,a.name);h.id='app'+i;
+  t.append(h);
+  if(a.tagline)t.append(el('p','tag',a.tagline));
+  if(a.category)t.append(el('span','badge',a.category));
+  top.append(ic,t);
+  const d=el('p','desc',a.description||'');
+  const meta=el('ul','meta');meta.id='meta'+i;
+  const m1=el('li');m1.innerHTML='<b>Downloads:</b> <span class="dl">…</span>';
+  meta.append(m1);
+  const btn=el('a','btn','⬇ Download APK');
+  btn.href=`https://github.com/${a.repo}/releases/latest/download/${a.apk}`;
+  btn.setAttribute('aria-label','Download '+a.name+' APK, free');
+  btn.rel='noopener';
+  li.append(top,d,meta,btn);
+  return li;
+}
+
+async function stats(a){
+  const key='d4u_'+a.repo;
+  try{const c=JSON.parse(sessionStorage.getItem(key)||'null');if(c&&Date.now()-c.t<600000)return c.v}catch(e){}
+  const r=await fetch(`https://api.github.com/repos/${a.repo}/releases?per_page=100`,{headers:{Accept:'application/vnd.github+json'}});
+  if(!r.ok)throw new Error('api '+r.status);
+  const rel=await r.json();
+  let total=0,size=0,ver='',date='';
+  rel.forEach((x,idx)=>{(x.assets||[]).forEach(s=>{if(s.name.toLowerCase().endsWith('.apk')){total+=s.download_count||0;if(!ver&&s.name===a.apk){ver=x.tag_name;size=s.size;date=x.published_at}}})});
+  const v={total,size,ver,date};
+  try{sessionStorage.setItem(key,JSON.stringify({t:Date.now(),v}))}catch(e){}
+  return v;
+}
+
+async function init(){
+  const list=$('list');
+  try{
+    const r=await fetch('apps.json',{cache:'no-cache'});
+    APPS=await r.json();
+  }catch(e){
+    list.replaceChildren(el('li','empty','Could not load the app list. Please refresh the page.'));return;
+  }
+  $('statApps').textContent=APPS.length;$('statAppsW').textContent=APPS.length===1?'app':'apps';
+  APPS.forEach((a,i)=>list.append(card(a,i)));
+  let sum=0,done=0;
+  await Promise.all(APPS.map(async(a,i)=>{
+    const li=list.children[i],dl=li.querySelector('.dl');
+    try{
+      const s=await stats(a);sum+=s.total;
+      dl.textContent=nf.format(s.total);
+      const meta=li.querySelector('.meta');
+      if(s.ver){const v=el('li');v.innerHTML='<b>Version:</b> <span></span>';v.lastChild.textContent=s.ver;meta.append(v)}
+      if(s.size){const z=el('li');z.innerHTML='<b>Size:</b> <span></span>';z.lastChild.textContent=fmtSize(s.size);meta.append(z)}
+      if(s.date){const u=el('li');u.innerHTML='<b>Updated:</b> <span></span>';u.lastChild.textContent=fmtDate(s.date);meta.append(u)}
+    }catch(e){dl.textContent='not available right now'}
+    done++;
+  }));
+  $('statDl').textContent=nf.format(sum);
+}
+
+$('q').addEventListener('input',()=>{
+  const q=$('q').value.trim().toLowerCase();let n=0;
+  [...$('list').children].forEach(li=>{const show=!q||(li.dataset.search||'').includes(q);li.hidden=!show;if(show)n++});
+  $('empty').hidden=n>0;
+  $('status').textContent=n+(n===1?' app found':' apps found');
+});
+
+init();
+</script>
+</body>
+</html>
